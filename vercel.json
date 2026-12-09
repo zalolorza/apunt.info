@@ -1,0 +1,38 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "query", "key": "start", "value": "(?<n>\\d+)" }],
+      "destination": "/index__start=:n.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.php",
+      "has": [{ "type": "query", "key": "start", "value": "(?<n>\\d+)" }],
+      "destination": "/index.php/index__start=:n.html",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/:path*",
+      "has": [{ "type": "query", "key": "start", "value": "(?<n>\\d+)" }],
+      "destination": "/index.php/:path*/index__start=:n.html",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)feed_type=rss(.*)",
+      "headers": [{ "key": "Content-Type", "value": "application/rss+xml; charset=utf-8" }]
+    },
+    {
+      "source": "/(.*)feed_type=atom(.*)",
+      "headers": [{ "key": "Content-Type", "value": "application/atom+xml; charset=utf-8" }]
+    },
+    {
+      "source": "/(images|templates|media|cache)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}

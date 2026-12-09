@@ -1,0 +1,480 @@
+<!DOCTYPE HTML>
+<html lang="ca-es" dir="ltr"  data-config='{"twitter":1,"plusone":0,"facebook":1,"style":"salmon"}'>
+
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <meta name="keywords" content="apunt, bages, berguedà, solsonès, notícies, notícia, actualitat, comunicació" />
+  <meta name="description" content="Mitjà de comunicació d'actualitat, investigació, debat i anàlisi de les comarques del Bages, Berguedà i Solsonès. " />
+  <meta name="generator" content="Joomla! - Open Source Content Management" />
+  <title>Apunt - Bages, Beguedà i Solsonès</title>
+  <link href="index.html" rel="canonical" />
+  <link href="../../templates/yoo_nite/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+  <link rel="stylesheet" href="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/libraries/dpcalendar/dpcalendar.css" type="text/css" />
+  <link rel="stylesheet" href="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/libraries/jquery/themes/bootstrap/jquery-ui.custom.css" type="text/css" />
+  <link rel="stylesheet" href="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/libraries/fullcalendar/fullcalendar.css" type="text/css" />
+  <link rel="stylesheet" href="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/views/calendar/tmpl/dpcalendar.css" type="text/css" />
+  <link rel="stylesheet" href="../../cache/widgetkit/widgetkit-5b51a5dc.css" type="text/css" />
+  <script src="../../media/jui/js/jquery.min.js" type="text/javascript"></script>
+  <script src="../../media/jui/js/jquery-noconflict.js" type="text/javascript"></script>
+  <script src="../../media/jui/js/jquery-migrate.min.js" type="text/javascript"></script>
+  <script src="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/libraries/jquery/dpcalendar/dpNoConflict.js" type="text/javascript"></script>
+  <script src="https://web.archive.org/web/20191121173050/http://apunt.info/media/jui/js/bootstrap.min.js" type="text/javascript"></script>
+  <script src="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/libraries/dpcalendar/dpcalendar.js" type="text/javascript"></script>
+  <script src="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/libraries/jquery/ui/jquery-ui.custom.min.js" type="text/javascript"></script>
+  <script src="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/libraries/fullcalendar/fullcalendar.min.js" type="text/javascript"></script>
+  <script src="https://web.archive.org/web/20191121173050/http://apunt.info/components/com_dpcalendar/views/calendar/tmpl/dpcalendar.js" type="text/javascript"></script>
+  <script src="http://platform.twitter.com/widgets.js" type="text/javascript"></script>
+  <script src="http://connect.facebook.net/ca_ES/all.js#xfbml=1" type="text/javascript"></script>
+  <script src="../../cache/widgetkit/widgetkit-3e1afa98.js" type="text/javascript"></script>
+  <script type="text/javascript">
+// <![CDATA[ 
+dpjQuery(document).ready(function(){
+	var today = new Date();
+	var tmpYear = today.getFullYear();
+	var tmpMonth = today.getMonth();
+	var tmpDay = today.getDate();
+	var tmpView = 'month';
+	var vars = window.location.hash.replace(/&amp;/gi, "&").split("&");
+	for ( var i = 0; i < vars.length; i++ ){
+		if(vars[i].match("^#year"))tmpYear = vars[i].substring(6);
+		if(vars[i].match("^month"))tmpMonth = vars[i].substring(6)-1;
+		if(vars[i].match("^day"))tmpDay = vars[i].substring(4);
+		if(vars[i].match("^view"))tmpView = vars[i].substring(5);
+	}
+	if (dpjQuery(document).width() < 500) {tmpView = 'list';}
+	dpjQuery('#dpcalendar_component').fullCalendar({
+		header: {
+			left: 'prev,next ',
+			center: 'title',
+			right: 'month,agendaWeek,agendaDay,list'
+		},
+		year: tmpYear,
+		month: tmpMonth,
+		date: tmpDay,
+		defaultView: tmpView,
+		weekNumbers: false,
+		weekNumberTitle: '',
+		theme: false,
+		weekends: true,
+		titleFormat: { 
+			month: 'MMMM yyyy',
+			week: "MMM d[ yyyy]{ '-'[ MMM] d yyyy}",
+			day: 'dddd, MMM d, yyyy',
+			list: 'MMM d yyyy'},
+		firstDay: 1,
+		firstHour: 6,
+		maxTime: 24,
+		minTime: 0,
+		weekMode: 'fixed',
+		monthNames: ['Gener','Febrer','Març','abril','Mai','Juny','Juliol','Agost','Setembre','Octubre','Novembre','Desembre'],
+		monthNamesShort: ['Gen','febrer','Mar','Abr','Mai','Jun','Jul','Ago','Set','Oct','Nov','Des'],
+		dayNames: ['Diumenge','Dilluns','Dimarts','Dimecres','Dijous','Divendres','Dissabte'],
+		dayNamesShort: ['Diu','Dil','Dim','Dic','Dij','Div','Dis'],
+		dayNamesShort: ['Diu','Dil','Dim','Dic','Dij','Div','Dis'],
+		startParam: 'date-start',
+		endParam: 'date-end',
+		slotEventOverlap: true,
+		timeFormat: { 
+			month: 'HH:mm',
+			week: "HH:mm",
+			day: 'HH:mm',
+			list: 'HH:mm'},
+		columnFormat: { month: 'ddd', week: 'ddd d', day: 'dddd d'},
+		axisFormat: 'h:mm tt',
+		allDayText: 'Tot el dia',
+			buttonText: {
+			today:    'Avui',
+			month:    'mes',
+			week:     'setmana',
+			day:      'dia',
+			list:     'Llistar'
+		},
+		listSections: 'smart',
+		listRange: 30,
+		listPage: 30,
+		listTexts: {
+						until: 'Fins',
+						past: 'Esdeveniment passats',
+						today: 'Avui',
+						tomorrow: 'Demà',
+						thisWeek: 'Aquesta setmana',
+						nextWeek: 'Setmana següent',
+						thisMonth: 'Aquest mes',
+						nextMonth: 'Mes següent',
+						future: 'Esdeveniment futurs',
+						week: 'Setmana'
+					},
+		eventSources: [
+				'/index.php/agenda/events?format=raw&limit=0&ids=39&my=0'	],
+		viewRender: function(view) {
+			var d = dpjQuery('#dpcalendar_component').fullCalendar('getDate');
+			var newHash = 'year='+d.getFullYear()+'&month='+(d.getMonth()+1)+'&day='+d.getDate()+'&view='+view.name;
+			if(window.location.hash.replace(/&amp;/gi, "&") != newHash)
+			window.location.hash = newHash;
+		},
+		eventRender: function(event, element) {
+			if (event.description){
+				element.tooltip({html: true, title: dpEncode(event.description), delay: { show: 100, hide: event.description.indexOf('task=event.edit') > -1 || event.description.indexOf('task=event.delete') > -1 ? 1500 : 200 }, container: '#dpcalendar_component'});}
+		},
+		eventDrop: function(event, dayDelta, minuteDelta, allDay, revertFunc, jsEvent, ui, view){
+			dpjQuery('#dpcalendar_component_loading').show();dpjQuery(jsEvent.target).tooltip('hide');
+			dpjQuery.ajax({
+				type: 'POST',
+				url: 'index.php?option=com_dpcalendar&task=event.move',
+				data: {id: event.id, days:  dayDelta, minutes:  minuteDelta, allDay: allDay},
+				success: function (data) {
+					dpjQuery('#dpcalendar_component_loading').hide();
+					var json = dpjQuery.parseJSON(data);
+					if (json.data.url) event.url = json.data.url;
+					Joomla.renderMessages(json.messages);
+				}
+			});
+		},
+		eventResize: function(event, dayDelta, minuteDelta, revertFunc, jsEvent, ui, view){
+			dpjQuery('#dpcalendar_component_loading').show();dpjQuery(jsEvent.target).tooltip('hide');
+			dpjQuery.ajax({
+				type: 'POST',
+				url: 'index.php?option=com_dpcalendar&task=event.move',
+				data: {id: event.id, days:  dayDelta, minutes:  minuteDelta, allDay: false, onlyEnd: true},
+				success: function (data) {
+					dpjQuery('#dpcalendar_component_loading').hide();
+					var json = dpjQuery.parseJSON(data);
+					if (json.data.url) event.url = json.data.url;
+					Joomla.renderMessages(json.messages);
+				}
+			});
+		},
+		eventClick: function(event, jsEvent, view) {
+		        window.location = dpEncode(event.url); return false;
+		},
+		dayClick: function(date, allDay, jsEvent, view) {
+dpjQuery('#dpcalendar_component').fullCalendar('gotoDate', date).fullCalendar('changeView', 'agendaDay');
+		},
+		loading: function(bool) {
+			if (bool) {
+				dpjQuery('#dpcalendar_component_loading').show();
+			}else{
+				dpjQuery('#dpcalendar_component_loading').hide();
+			}
+		}
+	});
+	var custom_buttons = '<span class="fc-button fc-button-datepicker fc-state-default fc-corner-left fc-corner-right">'+
+			'<span class="fc-button-inner"><span class="fc-button-content" id="dpcalendar_component_date_picker_button">'+
+			'<input type="hidden" id="dpcalendar_component_date_picker" value="">'+
+			'<i class="icon-calendar" title="Anar a..."></i>'+
+			'</span></span></span>';
+		custom_buttons +='<span class="hidden-phone fc-button fc-button-print fc-state-default fc-corner-left fc-corner-right">'+
+			'<span class="fc-button-inner"><span class="fc-button-content" id="dpcalendar_component_print_button">'+
+			'<i class="icon-print" title="Imprimir"></i>'+
+			'</span></span></span>';
+	dpjQuery('span.fc-header-space').after(custom_buttons);
+	if (dpjQuery('table').disableSelection) dpjQuery('div.fc-button-today').closest('table.fc-header').disableSelection();
+	dpjQuery("#dpcalendar_component_date_picker").datepicker({
+		dateFormat: 'dd-mm-yy',
+		changeYear: true, 
+		dayNames: ['Diumenge','Dilluns','Dimarts','Dimecres','Dijous','Divendres','Dissabte'],
+		dayNamesShort: ['Diu','Dil','Dim','Dic','Dij','Div','Dis'],
+		dayNamesMin: ['Di','Di','Di','Di','Di','Di','Di'],
+		monthNames: ['Gener','Febrer','Març','abril','Mai','Juny','Juliol','Agost','Setembre','Octubre','Novembre','Desembre'],
+		monthNamesShort: ['Gen','febrer','Mar','Abr','Mai','Jun','Jul','Ago','Set','Oct','Nov','Des'],
+		firstDay: 1,
+		showButtonPanel: true,
+		closeText: 'Cancel·la',
+		currentText: 'Avui',
+		onSelect: function(dateText, inst) {
+			var d = dpjQuery('#dpcalendar_component_date_picker').datepicker('getDate');
+			var view = dpjQuery('#dpcalendar_component').fullCalendar('getView').name;
+			dpjQuery('#dpcalendar_component').fullCalendar('gotoDate', d);
+		}
+	});
+	dpjQuery(window).bind( 'hashchange', function(){
+		var today = new Date();
+		var tmpYear = today.getFullYear();
+		var tmpMonth = today.getMonth();
+		var tmpDay = today.getDate();
+		var tmpView = 'month';
+		var vars = window.location.hash.replace(/&amp;/gi, "&").split("&");
+		for ( var i = 0; i < vars.length; i++ ){
+			if(vars[i].match("^#year"))tmpYear = vars[i].substring(6);
+			if(vars[i].match("^month"))tmpMonth = vars[i].substring(6)-1;
+			if(vars[i].match("^day"))tmpDay = vars[i].substring(4);
+			if(vars[i].match("^view"))tmpView = vars[i].substring(5);
+		}
+		var date = new Date(tmpYear, tmpMonth, tmpDay,0,0,0);
+		var d = dpjQuery('#dpcalendar_component').fullCalendar('getDate');
+		var view = dpjQuery('#dpcalendar_component').fullCalendar('getView');
+		if(date.getFullYear() != d.getFullYear() || date.getMonth() != d.getMonth() || date.getDate() != d.getDate())
+			dpjQuery('#dpcalendar_component').fullCalendar('gotoDate', date);
+		if(view.name != tmpView)
+			dpjQuery('#dpcalendar_component').fullCalendar('changeView', tmpView);
+	});
+	dpjQuery('.ui-widget-overlay').on('click', function() { dpjQuery('#dpcalendar-dialog').dialog('close'); });
+dpjQuery('#dpcalendar_view_list').hide();
+});
+// ]]>
+
+  </script>
+  <meta property="og:url" content="http://www.apunt.info/index.php/agenda"/>
+  <meta property="fb:admins" content=""/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content="http://www.apunt.info/index.php/agenda"/>
+  <meta property="og:site_name" content=""/>
+  <meta property="og:locale" content="ca_ES"/>
+  <meta property="og:title" content="Apunt - Bages, Beguedà i Solsonès"/>
+
+<link rel="apple-touch-icon-precomposed" href="../../templates/yoo_nite/apple_touch_icon.png">
+<link rel="stylesheet" href="../../templates/yoo_nite/styles/salmon/css/bootstrap.css">
+<link rel="stylesheet" href="../../templates/yoo_nite/styles/salmon/css/theme.css">
+<link rel="stylesheet" href="../../templates/yoo_nite/css/custom.css">
+<script src="../../templates/yoo_nite/warp/vendor/uikit/js/uikit.js"></script>
+<script src="../../templates/yoo_nite/warp/vendor/uikit/js/addons/autocomplete.js"></script>
+<script src="../../templates/yoo_nite/warp/vendor/uikit/js/addons/search.js"></script>
+<script src="../../templates/yoo_nite/warp/js/social.js"></script>
+<script src="../../templates/yoo_nite/js/theme.js"></script>
+
+
+
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-59536953-1', 'apunt.info');
+  ga('send', 'pageview');
+</script>
+<!-- Universal Google Analytics Plugin by PB Web Development -->
+
+</head>
+
+<body class="tm-sidebar-a-right tm-sidebars-1 tm-noblog  tm-navbar-animated">
+
+      <div class="tm-toolbar uk-clearfix">
+       <div class="uk-container uk-container-center">
+           <div class="uk-panel uk-panel-blank">
+	<h5 style="text-align: center; color: #999999;"><strong>Portal de comunicació del Bages, Berguedà i Solsonès<br /></strong></h5></div>       </div>
+   </div>
+    
+        <nav class="tm-navbar">
+        <div class="uk-container uk-container-center">
+            <div class="tm-navbar-center">
+
+                                <div class="tm-nav-logo uk-hidden-small">
+                    <a class="tm-logo uk-hidden-small" href="../../index.html">
+	<img src="../../images/apuntLOGO_inici.png" alt="" width="378" height="103" /></a>
+                </div>
+                
+                                <div class="tm-nav uk-hidden-small">
+                    <div class="tm-nav-wrapper"><ul class="uk-navbar-nav uk-hidden-small"><li data-uk-dropdown="{}"><a href="../../index.html">INICI</a></li><li data-uk-dropdown="{}"><a href="../quisom/index.html">QUI SOM</a></li><li data-uk-dropdown="{}"><a href="../noticiesapunt/index.html">NOTÍCIES</a></li><li data-uk-dropdown="{}"><a href="../reportatges/index.html">REPORTATGES</a></li><li class="uk-active" data-uk-dropdown="{}"><a href="index.html">AGENDA</a></li><li data-uk-dropdown="{}"><a href="../opinio/index.html">OPINIÓ</a></li><li data-uk-dropdown="{}"><a href="../entrevistes/index.html">ENTREVISTES</a></li><li class="uk-parent" data-uk-dropdown="{}"><a href="#">
+	SECCIONS</a>
+<div class="uk-dropdown uk-dropdown-navbar uk-dropdown-width-1"><div class="uk-grid uk-dropdown-grid"><div class="uk-width-1-1"><ul class="uk-nav uk-nav-navbar"><li><a href="../seccions/seccioeconomia/index.html">Economia</a></li><li><a href="../seccions/secciolluitesidrets/index.html">Lluites i drets</a></li><li><a href="../seccions/seccioterritori/index.html">Territori</a></li><li><a href="../seccions/secciollibertats/index.html">Llibertats</a></li><li><a href="../seccions/seccioinstitucions/index.html">Institucions</a></li><li><a href="../seccions/seccioexpressions/index.html">Expressions</a></li></ul></div></div></div></li></ul>
+
+        <ul class="uk-navbar-nav uk-hidden-small">
+            <li class="uk-parent" data-uk-dropdown>
+                <a href="#">Cercar</a>
+                <div class="uk-dropdown uk-dropdown-navbar">		<div class="module">
+			<div>
+				<div>
+					<div>
+													<h3>Cercar</h3>
+											
+<form id="search-40" class="uk-search" action="index.html" method="post" role="search" data-uk-search="{'source': '/index.php/component/search/?tmpl=raw&amp;type=json&amp;ordering=&amp;searchphrase=all', 'param': 'searchword', 'msgResultsHeader': 'Resultats de cerca', 'msgMoreResults': '+ resultats', 'msgNoResults': 'No hi ha resultats', flipDropdown: 1}">
+	<input class="uk-search-field" type="search" name="searchword" placeholder="cercar...">
+	<button class="uk-search-close" type="reset"></button>
+	<input type="hidden" name="task"   value="search">
+	<input type="hidden" name="option" value="com_search">
+	<input type="hidden" name="Itemid" value="102">
+</form>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+            </li>
+        </ul></div>
+                </div>
+                
+                                    <a href="#offcanvas" class="uk-navbar-toggle uk-visible-small uk-vertical-align-middle" data-uk-offcanvas></a>
+                
+                                    <div class="uk-navbar-content uk-navbar-center uk-visible-small"><a class="tm-logo-small" href="../../index.html">
+	<img src="../../images/apuntLOGO_inici.png" alt="" width="438" height="119" /></a></div>
+                
+            </div>
+        </div>
+    </nav>
+    
+    
+    <div class="tm-wrapper">
+
+        
+        
+        
+                <div class="tm-block-top-main tm-block-padding">
+            <div class="uk-container uk-container-center">
+
+                <div class="tm-middle uk-grid" data-uk-grid-match data-uk-grid-margin>
+
+                                        <div class="tm-main uk-width-medium-7-10">
+
+                        
+                                                <main class="tm-content">
+
+                                                        <ul class="uk-breadcrumb"><li><a href="../../index.html">APUNT</a></li><li class="uk-active"><span>AGENDA</span></li></ul>                            
+                            
+<div class="dp-container">
+<div class="pull-left event-button"><div class="dp-share-button"><div><a href="http://twitter.com/share" class="twitter-share-button"
+		 data-via="@Apunt_" 
+		data-url="http://www.apunt.info/index.php/agenda"
+		data-text="Apunt - Bages, Begued&agrave; i Solson&egrave;s"
+		data-count="horizontal">Tweet</a></div></div></div>
+<div class="pull-left event-button"><div class="dp-share-button"><div id="fb-root"></div><fb:like href="index.html"
+			layout="button_count" show_faces="false"
+			send="true" width="" action="https://web.archive.org/web/20191121173050/http://apunt.info/index.php/like"
+			font="arial" colorscheme="light"></fb:like> 
+</div></div>
+<div class="pull-left event-button"><div class="dp-share-button"><script type="text/javascript"
+				src="http://apis.google.com/js/plusone.js">
+				{lang: 'ca'}
+				</script><g:plusone size="medium" href="index.html" count="1"></g:plusone></div></div>
+<div class="pull-left event-button"></div>
+<div class="clearfix"></div>
+
+<dl id="dpcalendar_view_list">
+	<dt>
+		<label class="checkbox">
+			<input type="checkbox" name="39" value="/index.php/agenda/events?format=raw&limit=0&ids=39&my=0" checked="checked" onclick="updateDPCalendarFrame(this)"/>
+			<font color="FE634A">
+				 Calendari de l'Apunt			</font>
+			[ <a href="index__task=ical.download_id=39.html">
+				iCal				</a> ]
+		</label>
+	</dt>
+	<dd></dd>
+</dl>
+<div style="text-align:center">
+<img id="dpcalendar_view_toggle_status" src="https://web.archive.org/web/20191121173050/http://apunt.info/media/com_dpcalendar/images/site/down.png" alt="Llista de calendaris" title="Llista de calendaris"/>
+</div>
+
+<div id='dpcalendar_component_loading' style="text-align: center;">
+	<img src="https://web.archive.org/web/20191121173050/http://apunt.info/media/com_dpcalendar/images/site/ajax-loader.gif"  alt="loader" />
+</div>
+<div id="dpcalendar_component"></div>
+<div id='dpcalendar_component_popup' style="visibility:hidden" ></div>
+<div class="dpcal-fb-comments-box"><div id="fb-root"></div><fb:comments width="700" num_posts="10" href="index.html" colorscheme="light"></fb:comments></div>
+<div id="dpc-event-view" class="modal hide" tabindex="-1" role="dialog" aria-hidden="true"
+	style="height:500px;">
+    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+  	<iframe style="width:99.6%;height:95%;border:none;"></iframe>
+</div>
+</div>
+
+
+                        </main>
+                        
+                        
+                    </div>
+                    
+                                                                                                    <aside class="tm-sidebar-a uk-width-medium-3-10"><div class="uk-panel uk-panel-box uk-panel-box-primary"><h3 class="uk-panel-title">DARRERES PUBLICACIONS</h3>
+<ul class="uk-list uk-list-line">
+	<li><a href="../seccions/secciolluitesidrets/223-protesta-de-la-pahc-a-l-acte-electoral-de-ciu-al-kursaal/index.html">Protesta de la PAHC a l'acte electoral de CiU al Kursaal</a></li>
+	<li><a href="../seccions/seccioexpressions/222-iii-ruta-historica-anarquista-a-manresa/index.html">III ruta històrica anarquista a Manresa</a></li>
+	<li><a href="../seccions/secciolluitesidrets/221-laia-torrents-si-nosaltres-deixem-de-fer-les-feines-a-casa-o-fins-i-tot-deixem-de-tenir-criatures-el-mon-no-funcionaria/index.html">Laia Torrens: «Si nosaltres deixem de fer les feines a casa o fins i tot deixem de tenir criatures el món no funcionaria»</a></li>
+	<li><a href="../seccions/secciolluitesidrets/220-deixa-el-drap-i-encen-la-flama/index.html">“Deixa el drap i encén la flama”</a></li>
+	<li><a href="../seccions/seccioinstitucions/219-la-cup-de-manresa-i-democracia-municipal-presenten-recurs-contra-la-resolucio-de-la-junta-electoral-sobre-el-cas-de-la-llista-falsificada-de-pxc/index.html">La CUP de Manresa i Democràcia Municipal presenten recurs contra la resolució de la Junta Electoral sobre el cas de la llista falsificada de PxC</a></li>
+	<li><a href="../seccions/secciolluitesidrets/218-es-presenta-arran-solsones/index.html">Es presenta Arran Solsonès</a></li>
+</ul></div>
+<div class="uk-panel uk-panel-box uk-panel-box-secondary"><h3 class="uk-panel-title">TWITTER</h3><section class="wk-twitter wk-twitter-list">
+
+		<article>
+		
+				<a class="image" href="http://twitter.com/Apunt_">
+			<img src="http://pbs.twimg.com/profile_images/524702430726877184/1Xv5XOcp_normal.jpeg" width="32" height="32" alt="Apunt"/>
+		</a>
+			
+		<p class="content">Protesta de la PAHC a favor de la ILP de l'habitatge a l'acte electoral de CiU al Kursaal <a href="http://t.co/CCZUsuBAmh">http://t.co/CCZUsuBAmh</a> <a href="http://t.co/DHtDPo9NSd">http://t.co/DHtDPo9NSd</a></p>
+	
+		
+	</article>
+		<article>
+		
+				<a class="image" href="http://twitter.com/Apunt_">
+			<img src="http://pbs.twimg.com/profile_images/524702430726877184/1Xv5XOcp_normal.jpeg" width="32" height="32" alt="Apunt"/>
+		</a>
+			
+		<p class="content">Ara a Santpedor concentració: "Donem l'esquena al racisme. Feixisme mai més" <a href="http://t.co/yBAWoDB7Gb">http://t.co/yBAWoDB7Gb</a></p>
+	
+		
+	</article>
+		<article>
+		
+				<a class="image" href="http://twitter.com/Apunt_">
+			<img src="http://pbs.twimg.com/profile_images/524702430726877184/1Xv5XOcp_normal.jpeg" width="32" height="32" alt="Apunt"/>
+		</a>
+			
+		<p class="content">Escratxe de la <a href="http://twitter.com/PAHCBages">@PAHCBages</a> a l'acte de CiU al Kuursal de <a href="http://twitter.com/search?q=%23Manresa">#Manresa</a> . Reben la carta de ILP els diputats Rull i Bonvehí <a href="http://t.co/DVFQBXPukv">http://t.co/DVFQBXPukv</a></p>
+	
+		
+	</article>
+	
+</section></div></aside>
+                                        
+                </div>
+
+            </div>
+        </div>
+        
+        
+        
+                <div class="tm-block-bottom-c tm-block-padding tm-block-light">
+            <div class="uk-container uk-container-center">
+                <section class="tm-bottom-c uk-grid uk-grid-divider" data-uk-grid-match="{target:'> div > .uk-panel'}" data-uk-grid-margin>
+<div class="uk-width-1-1"><div class="uk-panel">
+	<h1 class="uk-h1 uk-margin-large" data-uk-scrollspy="{cls:'uk-animation-slide-top'}">Segueix-nos!</h1>
+<div class="uk-grid" data-uk-grid-margin="">
+<div class="uk-width-medium-1-4 uk-width-1-2">
+<div class="uk-panel" data-uk-scrollspy="{cls:'uk-animation-slide-bottom'}">
+<h3 class="uk-h4">PORTAL DE COMUNICACIÓ DEL BAGES, BERGUEDÀ I SOLSONÈS</h3>
+</div>
+</div>
+<div class="uk-width-medium-1-4 uk-width-1-2">
+<div class="uk-panel" data-uk-scrollspy="{cls:'uk-animation-slide-bottom'}">
+<h3 class="uk-h4">Escriu-nos</h3>
+Mail <a href="#">apunt@apunt.info</a>
+</div>
+</div>
+<div class="uk-width-medium-1-4 uk-width-1-2"><a title="FACEBOOK APUNT" href="https://www.facebook.com/apunt.info" target="_blank">facebook</a> </div>
+<div class="uk-width-medium-1-4 uk-width-1-2"><a title="TWITTER APUNT" href="https://twitter.com/apunt_" target="_blank">twitter</a></div>
+</div></div></div>
+</section>
+            </div>
+        </div>
+        
+        
+                <div class="tm-block-footer">
+            <div class="uk-container uk-container-center">
+
+                <footer class="tm-footer tm-link-muted">
+
+                                        <a class="tm-totop-scroller" data-uk-smooth-scroll href="#"></a>
+                    
+                    <div class="uk-panel">
+	<p>apunt.info</p>
+<p style="text-align: right;"><a href="../../index__id=134_avis-legal_catid=41.html">Avís legal</a></p></div>
+                </footer>
+
+            </div>
+        </div>
+        
+    </div>
+
+    
+        <div id="offcanvas" class="uk-offcanvas">
+        <div class="uk-offcanvas-bar"><ul class="uk-nav uk-nav-offcanvas"><li><a href="../../index.html">INICI</a></li><li><a href="../quisom/index.html">QUI SOM</a></li><li><a href="../noticiesapunt/index.html">NOTÍCIES</a></li><li><a href="../reportatges/index.html">REPORTATGES</a></li><li class="uk-active"><a href="index.html">AGENDA</a></li><li><a href="../opinio/index.html">OPINIÓ</a></li><li><a href="../entrevistes/index.html">ENTREVISTES</a></li><li class="uk-parent"><a href="#">
+	SECCIONS</a>
+<ul class="uk-nav-sub"><li><a href="../seccions/seccioeconomia/index.html">Economia</a></li><li><a href="../seccions/secciolluitesidrets/index.html">Lluites i drets</a></li><li><a href="../seccions/seccioterritori/index.html">Territori</a></li><li><a href="../seccions/secciollibertats/index.html">Llibertats</a></li><li><a href="../seccions/seccioinstitucions/index.html">Institucions</a></li><li><a href="../seccions/seccioexpressions/index.html">Expressions</a></li></ul></li></ul></div>
+    </div>
+    
+</body>
+</html>
