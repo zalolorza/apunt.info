@@ -10,10 +10,6 @@ export const metadata: Metadata = {
   description:
     "Mitjà de comunicació d'actualitat, investigació, debat i anàlisi de les comarques del Bages, Berguedà i Solsonès. ",
   keywords: ["apunt", "bages", "berguedà", "solsonès", "notícies", "notícia", "actualitat", "comunicació"],
-  icons: {
-    icon: "/templates/yoo_nite/favicon.ico",
-    apple: "/templates/yoo_nite/apple_touch_icon.png",
-  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
