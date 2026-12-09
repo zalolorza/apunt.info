@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "apunt-mirror",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1"],
+      "port": 8765
+    },
+    {
+      "name": "apunt-next",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "nextjs", "run", "start", "--", "-p", "3005"],
+      "port": 3005
+    }
+  ]
+}
