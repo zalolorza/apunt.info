@@ -1,0 +1,12 @@
+---
+id: 390
+title: Caus i esplais de Manresa es mostren crítics amb la campanya "Manresa et porto al cor"
+slug: caus-i-esplais-de-manresa-es-mostren-critics-amb-la-campanya-manresa-et-porto-al-cor
+category: secciolluitesidrets
+date: '2016-04-27'
+image: /images/causiesplais.jpg
+archived: intro
+original_url: http://apunt.info/index.php/seccions/secciolluitesidrets/390-caus-i-esplais-de-manresa-es-mostren-critics-amb-la-campanya-manresa-et-porto-al-cor
+---
+
+REDACCIÓ BAGES 27/04/2016Els agrupaments escoltes Antoni Gaudí, Cardenal Lluch, Cavall Bernat, La Salut de Viladordis i l'Esplai Vic-Remei han difós un comunicat on es mostren crítics amb la campanya "Manresa et porto al cor" que l'Ajuntament de Manresa ha engegat per promocionar la ciutat i el sentiment de pertinença. Afirmen no sentir-la pròxima, i troben a faltar que es tingui en compte "el teixit associatiu que mou l'educació en el lleure, com també altres entitats i moviments socials" REDACCIÓ BAGES 27/04/2016Els agrupaments escoltes Antoni Gaudí, Cardenal Lluch, Cavall Bernat, La Salut de Viladordis i l'Esplai Vic-Remei han difós un comunicat on es mostren crítics amb la campanya "Manresa et porto al cor" que l'Ajuntament de Manresa ha engegat per promocionar la ciutat i el sentiment de pertinença. En la campanya hi apareixen diferents entitats manresanes, persones destacades del món de l'esport, la música o l'art, així com diferents comerços i espais de la ciutat i del seu entorn natural.Aquestes cinc entitats d'educació en el lleure afirmen sentir-se "oblidades i poc valorades" per la iniciativa del consistori manresà. Critiquen que ningú els hagi convidat a fer visible la seva tasca i recorden que fa més de mig segle que són presents a la ciutat implicats en iniciatives socials, culturals o mediambientals. Afirmen que la seva missió és "educar per transformar" el seu entorn més proper i que ho fan perquè també porten "Manresa al cor".Per aquest motiu expliquen que valoren la iniciativa de la campanya però no se la senten pròxima, troben a faltar que es tingui en compte "el teixit associatiu que mou l'educació en el lleure, com també altres entitats i moviments socials". Alhora creuen que Manresa no seria la ciutat que és sense "la implicació i compromís" de totes aquestes entitats que es mouen per la "cohesió i transformació social". Acaben el comunicat expressant la seva voluntat de seguir transformant Manresa.

@@ -1,0 +1,313 @@
+100-marganell:
+  name: Marganell
+  path: /component/tags/tag/100-marganell
+101-maxam:
+  name: Maxam
+  path: /component/tags/tag/101-maxam
+102-expal:
+  name: Expal
+  path: /component/tags/tag/102-expal
+103-siria:
+  name: Síria
+  path: /component/tags/tag/103-siria
+104-turquia:
+  name: Turquia
+  path: /component/tags/tag/104-turquia
+105-aem:
+  name: AEM
+  path: /component/tags/tag/105-aem
+106-pla-europa-2020:
+  name: Pla Europa 2020
+  path: /component/tags/tag/106-pla-europa-2020
+107-portal-agulla:
+  name: Portal Agulla
+  path: /component/tags/tag/107-portal-agulla
+108-ecologisme:
+  name: Ecologisme
+  path: /component/tags/tag/108-ecologisme
+109-esquerra-independentista:
+  name: Esquerra Independentista
+  path: /component/tags/tag/109-esquerra-independentista
+110-racisme:
+  name: racisme
+  path: /component/tags/tag/110-racisme
+111-xenofobia:
+  name: xenofòbia
+  path: /component/tags/tag/111-xenofobia
+112-pahc:
+  name: PAHC
+  path: /component/tags/tag/112-pahc
+113-obra-social:
+  name: Obra Social
+  path: /component/tags/tag/113-obra-social
+114-cnt:
+  name: CNT
+  path: /component/tags/tag/114-cnt
+115-alerta-solidaria:
+  name: Alerta Solidària
+  path: /component/tags/tag/115-alerta-solidaria
+116-relat:
+  name: relat
+  path: /component/tags/tag/116-relat
+117-sindicalisme:
+  name: sindicalisme
+  path: /component/tags/tag/117-sindicalisme
+118-som-27-i-mes:
+  name: Som 27 i més
+  path: /component/tags/tag/118-som-27-i-mes
+119-uab:
+  name: UAB
+  path: /component/tags/tag/119-uab
+120-bonpreu:
+  name: Bonpreu
+  path: /component/tags/tag/120-bonpreu
+121-cup-manresa:
+  name: CUP Manresa
+  path: /component/tags/tag/121-cup-manresa
+22-economia:
+  name: economia
+  path: /component/tags/tag/22-economia
+23-drets-socials:
+  name: drets socials
+  path: /component/tags/tag/23-drets-socials
+24-defensa-territori:
+  name: defensa territori
+  path: /component/tags/tag/24-defensa-territori
+25-immigracio:
+  name: immigració
+  path: /component/tags/tag/25-immigracio
+26-feminisme:
+  name: feminisme
+  path: /component/tags/tag/26-feminisme
+28-art:
+  name: art,
+  path: /component/tags/tag/28-art
+29-exposicio:
+  name: exposició,
+  path: /component/tags/tag/29-exposicio
+30-manresa:
+  name: manresa
+  path: /component/tags/tag/30-manresa
+31-creacio:
+  name: creació
+  path: /component/tags/tag/31-creacio
+32-eleccions:
+  name: eleccions
+  path: /component/tags/tag/32-eleccions
+33-antiracisme:
+  name: antiracisme
+  path: /component/tags/tag/33-antiracisme
+34-antifeixisme:
+  name: antifeixisme
+  path: /component/tags/tag/34-antifeixisme
+35-castous:
+  name: CasTous
+  path: /component/tags/tag/35-castous
+36-ttip:
+  name: TTIP
+  path: /component/tags/tag/36-ttip
+37-tisa:
+  name: TISA
+  path: /component/tags/tag/37-tisa
+38-drets-laborals:
+  name: drets laborals
+  path: /component/tags/tag/38-drets-laborals
+39-grupinforma:
+  name: GrupInforma
+  path: /component/tags/tag/39-grupinforma
+40-coordinadora-feminista-bages:
+  name: Coordinadora Feminista Bages
+  path: /component/tags/tag/40-coordinadora-feminista-bages
+41-trata-amb-finalitats-d-explotacio-sexual:
+  name: Trata amb finalitats d'explotació sexual
+  path: /component/tags/tag/41-trata-amb-finalitats-d-explotacio-sexual
+42-cts:
+  name: CTS
+  path: /component/tags/tag/42-cts
+43-fma:
+  name: FMA
+  path: /component/tags/tag/43-fma
+44-askapena:
+  name: Askapena
+  path: /component/tags/tag/44-askapena
+45-euskal-herria:
+  name: Euskal Herria
+  path: /component/tags/tag/45-euskal-herria
+46-internacionalisme:
+  name: Internacionalisme
+  path: /component/tags/tag/46-internacionalisme
+47-mcdonald-s:
+  name: McDonald's
+  path: /component/tags/tag/47-mcdonald-s
+48-arran:
+  name: Arran
+  path: /component/tags/tag/48-arran
+49-estrep:
+  name: Estrep
+  path: /component/tags/tag/49-estrep
+50-sant-salvador-de-guardiola:
+  name: Sant Salvador de Guardiola
+  path: /component/tags/tag/50-sant-salvador-de-guardiola
+51-icl:
+  name: ICL
+  path: /component/tags/tag/51-icl
+52-iberpotash:
+  name: Iberpotash
+  path: /component/tags/tag/52-iberpotash
+53-volt-ii:
+  name: Volt II
+  path: /component/tags/tag/53-volt-ii
+54-balsareny:
+  name: Balsareny
+  path: /component/tags/tag/54-balsareny
+55-sallent:
+  name: Sallent
+  path: /component/tags/tag/55-sallent
+56-navas:
+  name: Navàs
+  path: /component/tags/tag/56-navas
+57-gas-natural:
+  name: Gas Natural
+  path: /component/tags/tag/57-gas-natural
+58-magatzem-gas:
+  name: Magatzem gas
+  path: /component/tags/tag/58-magatzem-gas
+59-ceta:
+  name: CETA
+  path: /component/tags/tag/59-ceta
+60-cie:
+  name: CIE
+  path: /component/tags/tag/60-cie
+61-lledoners:
+  name: Lledoners
+  path: /component/tags/tag/61-lledoners
+62-berga:
+  name: Berga
+  path: /component/tags/tag/62-berga
+63-casino:
+  name: Casino
+  path: /component/tags/tag/63-casino
+64-ciu:
+  name: CiU
+  path: /component/tags/tag/64-ciu
+65-habitatge:
+  name: habitatge
+  path: /component/tags/tag/65-habitatge
+66-pisos:
+  name: Pisos
+  path: /component/tags/tag/66-pisos
+67-buits:
+  name: Buits
+  path: /component/tags/tag/67-buits
+68-transsexualitat:
+  name: transsexualitat
+  path: /component/tags/tag/68-transsexualitat
+69-alan:
+  name: Alan
+  path: /component/tags/tag/69-alan
+70-acciolila:
+  name: AccióLila
+  path: /component/tags/tag/70-acciolila
+71-boscos:
+  name: boscos
+  path: /component/tags/tag/71-boscos
+72-ucfr:
+  name: UCFR
+  path: /component/tags/tag/72-ucfr
+73-som:
+  name: SOM
+  path: /component/tags/tag/73-som
+74-xarxa-de-pastors-i-pastores-de-catalunya:
+  name: Xarxa de Pastors i Pastores de Catalunya
+  path: /component/tags/tag/74-xarxa-de-pastors-i-pastores-de-catalunya
+75-suria:
+  name: Súria
+  path: /component/tags/tag/75-suria
+76-callus:
+  name: Callús
+  path: /component/tags/tag/76-callus
+77-santpedor:
+  name: Santpedor
+  path: /component/tags/tag/77-santpedor
+78-3-2:
+  name: 3+2
+  path: /component/tags/tag/78-3-2
+79-eu2015:
+  name: EU2015
+  path: /component/tags/tag/79-eu2015
+80-europa-2020:
+  name: Europa 2020
+  path: /component/tags/tag/80-europa-2020
+81-universitat:
+  name: Universitat
+  path: /component/tags/tag/81-universitat
+82-sepc:
+  name: SEPC
+  path: /component/tags/tag/82-sepc
+83-lomqe:
+  name: LOMQE
+  path: /component/tags/tag/83-lomqe
+84-educacio:
+  name: Educació
+  path: /component/tags/tag/84-educacio
+85-8-de-marc:
+  name: 8 de març
+  path: /component/tags/tag/85-8-de-marc
+86-dones:
+  name: dones
+  path: /component/tags/tag/86-dones
+87-accio-lila:
+  name: Acció Lila
+  path: /component/tags/tag/87-accio-lila
+88-coordinadora-feminista:
+  name: Coordinadora Feminista
+  path: /component/tags/tag/88-coordinadora-feminista
+89-endavant:
+  name: Endavant
+  path: /component/tags/tag/89-endavant
+90-cup:
+  name: CUP
+  path: /component/tags/tag/90-cup
+91-assemblea-llibertaria:
+  name: Assemblea Llibertària
+  path: /component/tags/tag/91-assemblea-llibertaria
+92-violencia-masclista:
+  name: violència masclista
+  path: /component/tags/tag/92-violencia-masclista
+93-agressions:
+  name: agressions
+  path: /component/tags/tag/93-agressions
+94-desigualtat:
+  name: desigualtat
+  path: /component/tags/tag/94-desigualtat
+95-treball:
+  name: treball
+  path: /component/tags/tag/95-treball
+96-bergueda:
+  name: Berguedà
+  path: /component/tags/tag/96-bergueda
+97-solsones:
+  name: Solsonès
+  path: /component/tags/tag/97-solsones
+98-bages:
+  name: Bages.
+  path: /component/tags/tag/98-bages
+99-bruc:
+  name: Bruc
+  path: /component/tags/tag/99-bruc
+entrevistes:
+  name: entrevista
+  menu: ENTREVISTES
+  path: /entrevistes
+noticiesapunt:
+  name: notícia
+  menu: NOTÍCIES
+  path: /noticiesapunt
+opinio:
+  name: opinió
+  menu: OPINIÓ
+  path: /opinio
+reportatges:
+  name: reportatge
+  menu: REPORTATGES
+  path: /reportatges

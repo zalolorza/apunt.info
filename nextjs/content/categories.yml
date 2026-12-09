@@ -1,0 +1,14 @@
+seccioeconomia:
+  name: Economia
+secciolluitesidrets:
+  name: Lluites i drets
+seccioterritori:
+  name: Territori
+secciollibertats:
+  name: Llibertats
+seccioinstitucions:
+  name: Institucions
+seccioexpressions:
+  name: Expressions
+general:
+  name: General

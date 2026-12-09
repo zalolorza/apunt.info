@@ -1,0 +1,14 @@
+/*
+ * The look comes entirely from the original YOOtheme "Nite" template
+ * (public/templates/yoo_nite), loaded in app/layout.tsx.
+ *
+ * The original articles set `text-align: justify` inline on almost every
+ * paragraph. In the Markdown content that is a per-article flag
+ * (`justify: true`), applied here so the text renders as before.
+ */
+.apunt-justify > p,
+.apunt-justify > h3,
+.apunt-justify > h4,
+.apunt-justify > h5 {
+  text-align: justify;
+}
